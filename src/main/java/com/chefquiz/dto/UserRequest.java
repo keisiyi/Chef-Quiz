@@ -1,0 +1,13 @@
+package com.chefquiz.dto;
+
+import com.chefquiz.model.Role;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record UserRequest(
+        @NotBlank String username,
+        @NotBlank String password,
+        @NotNull Role role
+) {
+}
